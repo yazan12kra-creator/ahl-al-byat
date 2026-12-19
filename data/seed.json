@@ -1,0 +1,112 @@
+{
+  "department": "كلية الآداب — قسم اللغة الإنكليزية (المرحلة الأولى)",
+  "sections": ["A", "B"],
+  "note_missing_student": "إذا لم يظهر اسمك في القائمتين (أو كنت من المسائي/الاستضافة غير المثبت)، يرجى مراجعة العمادة.",
+  "students": {
+    "A": [
+      "آلاء نجم", "اديانه عبيدة", "ام البنين طالب", "امال حياوي", "امل احمد محمد", "امير احمد", "انوار لطيف",
+      "بتول ستار عبد زيد", "بتول عدنان", "بتول قاسم", "براء طارق", "براء عباس دخيل", "بشائر نبيل", "بنين حيدر",
+      "بنين عادل", "بنين نصير", "بهاء طاهر", "تبارك ثامر", "تقى احمد", "حسن ضرغام", "حسن ناجي", "حسنين محمد",
+      "حسين عادل سامي", "حسين عباس", "حسين علاء", "حسين يوسف", "حنين فلاح", "حوراء احمد", "حوراء عقيل", "حوراء قاسم",
+      "حيدر احمد", "دعاء خالد", "دعاء محمد", "دعاء وليد", "ذو الفقار", "رحاب كامل", "رسل كريم", "رضا سعد نوري",
+      "رقية صدام حسين", "رقية هلال", "زكريا كريم", "زهراء حاتم حسين", "زهراء حامد", "زهراء عصام", "زهراء كاظم",
+      "زهراء كتاب", "زهراء نجم", "زهور صباح", "زينب احمد", "زينب جليل", "زينب رياض غانم", "زينب سعيد رحيب",
+      "زينب سعد", "زينب علي", "زينب عادل", "سارة كامل عطية", "سارة يوسف", "سجاد حيدر", "سجاد سمير", "سجى محسن",
+      "سيف سرحان", "شهد اثير", "صافي احمد", "صبى احمد", "ضي اركان", "طاهر علي", "طيبة احسان", "طيبه احمد",
+      "عبدالله كاظم", "عبدالله فلاح", "عذراء حمزة", "عطاء نبيل", "علا سمير", "علي احمد", "علي اسعد", "علي حسن حاكم",
+      "علي خالد", "علي رضا حيدر", "علي رضا كريم", "علي سلمان محمد", "علي عمار", "علي فيصل", "علي ماجد",
+      "علي محمد حبيب", "علي هادي", "علياء عباس", "عمار وسام", "غدير ايسر"
+    ],
+    "B": [
+      "غسق وارث", "غفران فراس", "فاطمة حسنين", "فاطمة احمد", "فاطمه حسين", "فاطمه حيدر", "فاطمه علي", "فاطمه ماجي",
+      "فاطمه محمد", "فاطمه محمد علوان", "فضه مالك", "كرار ثائر", "كوثر سعد", "ليث محمد", "مؤمل مالك", "محمد الامين",
+      "محمد علي", "مرتضى حسين", "مرتضى عباس", "مريم حسن جبير", "مريم حميد", "مسلم نوري", "ملاك حيدر صالح",
+      "ملاك عليدط", "ملاك حسن", "ملاك محمد", "نبأ علي", "نور الزهراء اركان", "نور الحسين", "نور الزهراء تيسير",
+      "نور الهدى", "نور الهدى صاحب", "نور حيدر", "هاشم", "هيا احمد عواد", "يوسف وسام", "ايات حيدر", "بتول ثامر",
+      "بثينه وليد", "براق محي", "بنين علاء", "بيداء هادي", "ثريا حسين", "حسين ابراهيم اسماعيل", "حسين علي عبد",
+      "حسين نعمة", "حوراء سليم", "حيدر صلاح", "دعاء حسين", "دعاء سامي", "دعاء كاظم", "راويه رحيم", "رحاب سلمان",
+      "رسل حمزه", "روان عباس", "ريم محمد", "زهراء ثامر", "زهراء جواد", "زهراء سعد", "زهراء عبد السيد", "زهراء علاوي",
+      "زهراء علي لطيف", "زهراء ياسر", "زيد اثير", "زينب الحوراء", "زينب علي", "زينب كاظم", "سجاد حسين", "سجاد محمد",
+      "سيف صلاح", "شهباء", "شيماء عبد الرزاق", "صابرين طاهر محمود", "ضحى خليل", "طيبه حسن", "عبدالله عباس",
+      "علي جواد عبد الزهره", "علي حسين", "علي عطية", "غدير وسام", "غفران حاكم حسين", "فاطمة علي عبد الامير",
+      "فاطمه حيدر", "فاطمة علي عادل", "فاطمه هادي ساجد", "محمد المهدي", "محمد جعفر علي", "مرتضى محمد فليح",
+      "مرتضى احمد", "منتظر محمد"
+    ]
+  },
+  "schedule": {
+    "A": [
+      {"day": "SAT", "time": "8:30-9:15", "course": "Literature", "instructor": "Mr. Issa"},
+      {"day": "SAT", "time": "9:30-10:15", "course": "Phonetics", "instructor": "Mr. Muaed"},
+      {"day": "SAT", "time": "10:30-11:15", "course": "Phonetics", "instructor": "Mr. Muaed"},
+      {"day": "SAT", "time": "11:30-12:15", "course": "Literature", "instructor": "Mr. Issa"},
+      {"day": "SAT", "time": "12:30-1:15", "course": "F. of Ed.", "instructor": "Mr. Ali"},
+      {"day": "SUN", "time": "8:30-9:15", "course": "Listening", "instructor": "Mr. Muaed"},
+      {"day": "SUN", "time": "9:30-10:15", "course": "Listening", "instructor": "Mr. Muaed"},
+      {"day": "SUN", "time": "10:30-11:15", "course": "Psychology", "instructor": "Mr. Ali"},
+      {"day": "SUN", "time": "11:30-12:15", "course": "Phonetics", "instructor": "Mr. Muaed"},
+      {"day": "SUN", "time": "12:30-1:15", "course": "Psychology", "instructor": "Mr. Ali"},
+      {"day": "MON", "time": "8:30-9:15", "course": "Literature", "instructor": "Mr. Issa"},
+      {"day": "MON", "time": "9:30-10:15", "course": "H.R.", "instructor": ""},
+      {"day": "MON", "time": "10:30-11:15", "course": "Computer", "instructor": "Dr. Sabah"},
+      {"day": "MON", "time": "11:30-12:15", "course": "Computer", "instructor": "Dr. Sabah"},
+      {"day": "MON", "time": "12:30-1:15", "course": "F. of Ed.", "instructor": "Mr. Ali"},
+      {"day": "TUES", "time": "8:30-9:15", "course": "Writing", "instructor": "Mr. Sajad"},
+      {"day": "TUES", "time": "9:30-10:15", "course": "Writing", "instructor": "Mr. Sajad"},
+      {"day": "TUES", "time": "11:30-12:15", "course": "Grammar", "instructor": "Mr. Hayder"},
+      {"day": "TUES", "time": "12:30-1:15", "course": "Grammar", "instructor": "Mr. Hayder"},
+      {"day": "WED", "time": "8:30-9:15", "course": "Grammar", "instructor": "Mr. Hayder"},
+      {"day": "WED", "time": "9:30-10:15", "course": "Arabic", "instructor": ""},
+      {"day": "WED", "time": "10:30-11:15", "course": "Reading", "instructor": "Mrs. Noor"},
+      {"day": "WED", "time": "11:30-12:15", "course": "Reading", "instructor": "Mrs. Noor"},
+      {"day": "WED", "time": "1:30-2:15", "course": "Arabic", "instructor": ""}
+    ],
+    "B": [
+      {"day": "SAT", "time": "8:30-9:15", "course": "Listening", "instructor": "Mr. Muaed"},
+      {"day": "SAT", "time": "9:30-10:15", "course": "F. of Ed.", "instructor": "Mr. Ali"},
+      {"day": "SAT", "time": "10:30-11:15", "course": "F. of Ed.", "instructor": "Mr. Ali"},
+      {"day": "SAT", "time": "11:30-12:15", "course": "Phonetics", "instructor": "Mr. Muaed"},
+      {"day": "SAT", "time": "12:30-1:15", "course": "Phonetics", "instructor": "Mr. Muaed"},
+      {"day": "SUN", "time": "8:30-9:15", "course": "Psychology", "instructor": "Mr. Ali"},
+      {"day": "SUN", "time": "9:30-10:15", "course": "Psychology", "instructor": "Mr. Ali"},
+      {"day": "SUN", "time": "10:30-11:15", "course": "Listening", "instructor": "Mr. Muaed"},
+      {"day": "SUN", "time": "11:30-12:15", "course": "Literature", "instructor": "Mr. Issa"},
+      {"day": "SUN", "time": "12:30-1:15", "course": "Phonetics", "instructor": "Mr. Muaed"},
+      {"day": "MON", "time": "8:30-9:15", "course": "Computer", "instructor": "Dr. Sabah"},
+      {"day": "MON", "time": "9:30-10:15", "course": "Computer", "instructor": "Dr. Sabah"},
+      {"day": "MON", "time": "11:30-12:15", "course": "H.R.", "instructor": ""},
+      {"day": "MON", "time": "12:30-1:15", "course": "Literature", "instructor": "Mr. Issa"},
+      {"day": "MON", "time": "1:30-2:15", "course": "Literature", "instructor": "Mr. Issa"},
+      {"day": "TUES", "time": "9:30-10:15", "course": "Grammar", "instructor": "Mr. Hayder"},
+      {"day": "TUES", "time": "10:30-11:15", "course": "Grammar", "instructor": "Mr. Hayder"},
+      {"day": "TUES", "time": "11:30-12:15", "course": "Writing", "instructor": "Mr. Sajad"},
+      {"day": "TUES", "time": "12:30-1:15", "course": "Writing", "instructor": "Mr. Sajad"},
+      {"day": "WED", "time": "8:30-9:15", "course": "Reading", "instructor": "Mrs. Noor"},
+      {"day": "WED", "time": "9:30-10:15", "course": "Reading", "instructor": "Mrs. Noor"},
+      {"day": "WED", "time": "10:30-11:15", "course": "Grammar", "instructor": "Mr. Hayder"},
+      {"day": "WED", "time": "11:30-12:15", "course": "Arabic", "instructor": ""},
+      {"day": "WED", "time": "12:30-1:15", "course": "Arabic", "instructor": ""}
+    ]
+  },
+  "materials": [
+    {"course": "Literature", "title": "ملزمة الأدب - مقدمة", "status": "success", "status_text": "معتمدة ✓"},
+    {"course": "Phonetics", "title": "ملزمة الصوتيات - الوحدة 1", "status": "success", "status_text": "معتمدة ✓"},
+    {"course": "Grammar", "title": "ملزمة النحو - الأزمنة", "status": "warning", "status_text": "مراجعة ⚠"}
+  ],
+  "guides": [
+    {"title": "دليل القسم والأساتذة", "detail": "Mr. Issa, Mr. Muaed, Mr. Ali, Dr. Sabah, Mr. Sajad, Mr. Hayder, Mrs. Noor"},
+    {"title": "ملاحظة الشُعب والاستضافة", "detail": "شعبة B تشمل الأسماء بعد غ وطلاب المسائي المستضافين؛ غير الموجود يراجع العمادة."}
+  ],
+  "exams": [
+    {"has_exam": true, "course": "Grammar", "type": "كويز / امتحان يومي", "date": "الثلاثاء", "notes": "راجع الأزمنة الأساسية"}
+  ],
+  "research": [
+    {"title": "بحث قصير: الفرق بين Phonetics و Phonology", "status": "warning", "status_text": "مطلوب بحث ⚠"}
+  ],
+  "assignments": [
+    {"section": "A", "course": "Writing", "title": "كتابة فقرة تعريفية (Paragraph)", "due": "الأربعاء"},
+    {"section": "B", "course": "Listening", "title": "الاستماع للمقطع الأول وتدوين الكلمات", "due": "الأحد"}
+  ],
+  "heatmap": [
+    {"topic": "Phonetics - Consonant Sounds", "page": 4, "votes": 9}
+  ]
+}

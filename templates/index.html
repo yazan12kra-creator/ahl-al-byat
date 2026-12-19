@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{ data.department }}</title>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
+  <style>
+    :root { --bg:#F7F8FA; --card:#FFFFFF; --primary:#173B63; --accent:#B58B45; --text:#1C2733; --muted:#596675; --ok:#277A56; --warn:#A86416; --err:#A23A3A; --border:rgba(28,39,51,.14); }
+    html[data-theme="dark"] { --bg:#0F1722; --card:#182334; --primary:#3B6EA5; --accent:#D4AF6A; --text:#F0F4F8; --muted:#9FB3C8; --ok:#34A874; --warn:#E09132; --err:#E05A5A; --border:rgba(240,244,248,.16); }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:"IBM Plex Sans Arabic",sans-serif;font-size:17px;line-height:1.8}
+    header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;background:var(--card);border-bottom:1px solid var(--border)}
+    .wrap{max-width:960px;margin:18px auto;padding:0 16px;display:grid;gap:14px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px}
+    .row{display:flex;flex-wrap:wrap;gap:10px}
+    input,select,button{font-family:inherit;font-size:16px;border-radius:10px;border:1px solid var(--border);padding:10px 12px}
+    input,select{background:var(--bg);color:var(--text)}
+    button{background:var(--primary);color:#fff;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:transform 140ms ease}
+    button:active{transform:scale(.96)}
+    button.ghost{background:transparent;color:var(--text)}
+    .tabs button.active{outline:2px solid var(--accent)}
+    .ok{color:var(--ok)} .warn{color:var(--warn)} .err{color:var(--err)}
+    .long{font-family:"Noto Naskh Arabic",serif;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <strong style="color:var(--accent)">{{ data.department }}</strong>
+      <div class="long" style="font-size:14px">اختيار القسم والشعبة + الجدول + الامتحانات والواجبات</div>
+    </div>
+    <button class="ghost" id="themeBtn" type="button"><i class="ti ti-sun-moon"></i><span>الوضع</span></button>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <div class="row">
+        <select id="deptSelect">
+          <option value="english_arts" selected>كلية الآداب — اللغة الإنكليزية (المرحلة الأولى)</option>
+        </select>
+        <select id="sectionSelect">
+          <option value="A">شعبة A</option>
+          <option value="B">شعبة B</option>
+        </select>
+        <input id="studentName" list="studentsList" placeholder="اكتب اسمك الثلاثي / الثنائي..." style="flex:1;min-width:220px" />
+        <datalist id="studentsList"></datalist>
+        <button id="checkBtn" type="button"><i class="ti ti-user-check"></i> تأكيد الطالب</button>
+      </div>
+      <div id="studentStatus" style="margin-top:10px"></div>
+    </section>
+
+    <section class="card">
+      <div class="row tabs">
+        <button type="button" class="active" data-tab="schedule"><i class="ti ti-calendar"></i> الجدول</button>
+        <button type="button" data-tab="materials"><i class="ti ti-book"></i> ملزمة</button>
+        <button type="button" data-tab="guides"><i class="ti ti-info-circle"></i> دليل</button>
+        <button type="button" data-tab="exams"><i class="ti ti-clipboard-check"></i> امتحان وبحث</button>
+        <button type="button" data-tab="assignments"><i class="ti ti-list-check"></i> واجبات</button>
+      </div>
+      <div id="tabContent" style="margin-top:14px"></div>
+    </section>
+  </main>
+
+  <script>
+    const DATA = {{ data | tojson }};
+    let current = { found: false, section: "A", schedule: DATA.schedule.A, materials: DATA.materials, guides: DATA.guides, exams: DATA.exams, research: DATA.research, assignments: DATA.assignments.filter(a=>a.section==="A") };
+    let activeTab = "schedule";
+
+    document.getElementById("themeBtn").onclick = () => {
+      const h = document.documentElement;
+      h.dataset.theme = h.dataset.theme === "dark" ? "light" : "dark";
+    };
+
+    function fillDatalist() {
+      const sec = document.getElementById("sectionSelect").value;
+      const dl = document.getElementById("studentsList");
+      dl.innerHTML = (DATA.students[sec] || []).map(n => `<option value="${n}">`).join("");
+    }
+    document.getElementById("sectionSelect").onchange = fillDatalist;
+    fillDatalist();
+
+    function renderTab() {
+      const el = document.getElementById("tabContent");
+      if (activeTab === "schedule") {
+        el.innerHTML = current.schedule.map(s => `<div>• <strong>${s.day}</strong> ${s.time} — ${s.course} (${s.instructor || "—"})</div>`).join("");
+      } else if (activeTab === "materials") {
+        el.innerHTML = current.materials.map(m => `<div>• ${m.title} — <span class="${m.status}">${m.status_text}</span></div>`).join("");
+      } else if (activeTab === "guides") {
+        el.innerHTML = current.guides.map(g => `<div>• <strong>${g.title}:</strong> ${g.detail}</div>`).join("");
+      } else if (activeTab === "exams") {
+        const ex = current.exams.map(e => `<div>• <strong>${e.has_exam ? "يوجد امتحان" : "لا يوجد امتحان"}:</strong> ${e.course} (${e.type} - ${e.date}) — ${e.notes}</div>`).join("");
+        const rs = current.research.map(r => `<div>• <strong>بحث:</strong> ${r.title} — <span class="${r.status}">${r.status_text}</span></div>`).join("");
+        el.innerHTML = ex + rs;
+      } else {
+        el.innerHTML = current.assignments.map(a => `<div>• <strong>${a.course}:</strong> ${a.title} (الموعد: ${a.due})</div>`).join("") || "لا توجد واجبات حالياً.";
+      }
+    }
+
+    document.querySelectorAll(".tabs button").forEach(b => {
+      b.onclick = () => {
+        document.querySelectorAll(".tabs button").forEach(x => x.classList.remove("active"));
+        b.classList.add("active");
+        activeTab = b.dataset.tab;
+        renderTab();
+      };
+    });
+
+    document.getElementById("checkBtn").onclick = async () => {
+      const section = document.getElementById("sectionSelect").value;
+      const name = document.getElementById("studentName").value;
+      const res = await fetch(`/api/student-check?section=${encodeURIComponent(section)}&name=${encodeURIComponent(name)}`);
+      current = await res.json();
+      const st = document.getElementById("studentStatus");
+      st.innerHTML = current.found
+        ? `<span class="ok"><i class="ti ti-circle-check"></i> ${name} — شعبة ${section}</span>`
+        : `<span class="err"><i class="ti ti-alert-triangle"></i> ${current.message}</span>`;
+      renderTab();
+    };
+
+    renderTab();
+  </script>
+</body>
+</html>
